@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>John Louie T. Lumbo – Virtual Assistant Portfolio</title>
+<meta name="claude:search" content="Online portfolio of John Louie T. Lumbo, a general virtual assistant specializing in data entry and lead research. Shows work experience, tools, training projects, award certificates, typing results, working hours and rates, and contact details. Dark layout with an orange accent. Similar to a freelancer or VA resume website.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0e0e0e;--bg2:#181818;--tx:#f4f2ef;--mu:#a9a49e;--ln:#2e2e2e;--ac:#e0703a;--on-ac:#14100d;color-scheme:dark;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#faf8f5;--bg2:#efebe5;--tx:#1a1816;--mu:#625d57;--ln:#d9d3cb;--ac:#b8501f;--on-ac:#fff;color-scheme:light}}
+:root[data-theme="dark"]{--bg:#0e0e0e;--bg2:#181818;--tx:#f4f2ef;--mu:#a9a49e;--ln:#2e2e2e;--ac:#e0703a;--on-ac:#14100d}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:400 17px/1.65 Inter,system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque",Inter,sans-serif;line-height:1.08;margin:0}
+h2{font-size:clamp(2rem,5vw,3.2rem);font-weight:800;margin-bottom:.6rem}
+h3{font-size:1.25rem;font-weight:600}
+p{margin:.5rem 0;max-width:62ch}
+a{color:inherit}
+img{max-width:100%;display:block}
+:focus-visible{outline:3px solid var(--ac);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+section{padding:84px 0;border-top:1px solid var(--ln)}
+.lead{color:var(--mu);font-size:1.1rem}
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--ln)}
+nav .wrap{display:flex;gap:6px 22px;align-items:center;overflow-x:auto;padding-top:12px;padding-bottom:12px;white-space:nowrap}
+nav b{font-family:"Bricolage Grotesque",sans-serif;font-size:1.1rem;margin-right:auto}
+nav a{text-decoration:none;color:var(--mu);font-size:.95rem}
+nav a:hover{color:var(--tx)}
+.btn{display:inline-block;padding:13px 24px;border-radius:999px;background:var(--ac);color:var(--on-ac);font-weight:600;text-decoration:none}
+.btn.ghost{background:none;color:var(--tx);border:1.5px solid var(--ln)}
+.btn:hover{filter:brightness(1.1)}
+.hero{padding:56px 0 0;border:0;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:30px;align-items:end}
+.hero h1{font-size:clamp(3rem,9vw,6.4rem);font-weight:800;letter-spacing:-.025em}
+.hero .role{font-size:1.2rem;margin:20px 0 6px;font-weight:500}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0 56px}
+.hero img{border-radius:22px 22px 0 0;width:100%;max-height:640px;object-fit:cover;object-position:top}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.two img{border-radius:16px}
+.quote{font:800 clamp(1.5rem,3.4vw,2.2rem)/1.2 "Bricolage Grotesque",sans-serif;margin-bottom:18px}
+.tl{list-style:none;margin:30px 0 0;padding:0 0 0 26px;border-left:2px solid var(--ln)}
+.tl li{position:relative;padding:0 0 28px}
+.tl li::before{content:"";position:absolute;left:-33px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--ac)}
+.tl span{color:var(--mu);display:block;font-size:.95rem}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;padding:0;list-style:none}
+.chips li{background:var(--bg2);border:1px solid var(--ln);border-radius:12px;padding:12px 20px;font-weight:500}
+.proj{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:22px;margin-top:34px}
+.card{background:var(--bg2);border:1px solid var(--ln);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.card .ph{aspect-ratio:16/10;overflow:hidden;background:#fff}
+.card .ph img{width:100%;height:100%;object-fit:cover;object-position:top;cursor:zoom-in}
+.card div.t{padding:16px 18px 20px}
+.card p{color:var(--mu);font-size:.95rem;margin:.3rem 0 0}
+.strip{display:flex;gap:10px;overflow-x:auto;padding:12px 18px 0}
+.strip img{height:64px;width:auto;border-radius:6px;cursor:zoom-in;border:1px solid var(--ln)}
+.steps{counter-reset:s;list-style:none;padding:0;margin:30px 0 0;display:grid;gap:14px}
+.steps li{counter-increment:s;display:flex;gap:18px;align-items:center;padding:16px 20px;background:var(--bg2);border-radius:14px;font-weight:500}
+.steps li::before{content:counter(s);font:800 1.5rem "Bricolage Grotesque",sans-serif;color:var(--ac);min-width:28px}
+.awards{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px;margin-top:30px}
+.awards figure{margin:0;background:var(--bg2);border:1px solid var(--ln);border-radius:14px;overflow:hidden}
+.awards img{width:100%;aspect-ratio:10/7;object-fit:cover;cursor:zoom-in;background:#fff}
+.awards figcaption{padding:12px 14px;font-weight:500;font-size:.95rem}
+.nums{display:flex;gap:28px;flex-wrap:wrap;margin:22px 0}
+.nums div{font:800 3rem/1 "Bricolage Grotesque",sans-serif}
+.nums small{display:block;font:400 .9rem Inter,sans-serif;color:var(--mu);margin-top:6px}
+.av{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:30px}
+.av div{background:var(--bg2);border:1px solid var(--ln);border-radius:16px;padding:22px}
+.av b{display:block;color:var(--mu);font-weight:500;font-size:.95rem}
+.av strong{display:block;font:800 1.9rem/1.2 "Bricolage Grotesque",sans-serif;margin:6px 0}
+.av .rate{border-color:var(--ac)}
+.av span{color:var(--mu);font-size:.92rem}
+.contact{background:var(--ac);color:var(--on-ac);border:0}
+.contact p{color:inherit}
+.contact .btn{background:var(--on-ac);color:var(--ac)}
+.contact .btn.ghost{background:none;color:var(--on-ac);border-color:var(--on-ac)}
+footer{padding:26px 0 34px;color:var(--mu);font-size:.9rem}
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.92);display:none;align-items:center;justify-content:center;z-index:50;padding:20px}
+#lb.on{display:flex}
+#lb img{max-height:88vh;max-width:94vw;border-radius:8px;background:#fff}
+#lb button{position:absolute;background:#222;color:#fff;border:0;border-radius:50%;width:46px;height:46px;font-size:22px;cursor:pointer}
+#lb .x{top:calc(14px + env(safe-area-inset-top,0px));right:14px}
+#lb .p{left:12px}#lb .n{right:12px}
+@media(max-width:780px){.hero .wrap,.two{grid-template-columns:1fr}.hero img{max-height:480px}section{padding:60px 0}.hero .cta{margin-bottom:34px}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>J. Lumbo</b><a href="#about">About</a><a href="#experience">Experience</a><a href="#tools">Tools</a><a href="#projects">Projects</a><a href="#awards">Awards</a><a href="#rates">Availability</a><a href="#contact">Contact</a></div></nav>
+
+<header class="hero"><div class="wrap">
+<div>
+<h1>John Louie T. Lumbo</h1>
+<p class="role">General Virtual Assistant, Data Entry and Lead Research</p>
+<p class="lead">I turn messy information into organized, accurate records and keep client work moving on schedule.</p>
+<div class="cta"><a class="btn" href="mailto:lumbojohnlouie@gmail.com">Email me</a><a class="btn ghost" href="#projects">See my work</a></div>
+</div>
+<img src="images/img01.jpg" alt="Portrait of John Louie T. Lumbo" width="679" height="1012">
+</div></header>
+
+<section id="about"><div class="wrap two">
+<div>
+<h2>About me</h2>
+<p class="quote">A detail-oriented virtual assistant who turns ideas into organized results.</p>
+<p>I’m a hardworking, adaptable Virtual Assistant who enjoys learning new skills and taking on new challenges. My background in customer service, administrative tasks, and data entry has made me organized, resourceful, and comfortable working with different tools.</p>
+<p>I believe dependable support comes from accuracy, clear communication, organized workflows, and respect for the client’s time and information.</p>
+</div>
+<img src="images/img02.jpg" alt="Laptop and notebook on a tidy desk" loading="lazy">
+</div></section>
+
+<section id="experience"><div class="wrap">
+<h2>Work experience</h2>
+<p class="lead">Customer service and administrative support, with hands-on experience in office operations and remote work.</p>
+<ul class="tl">
+<li><h3>Office Operations Assistant</h3>RuiFeng Group Company, Cambodia<span>December 2023 – March 2025</span></li>
+<li><h3>Customer Service Representative</h3>Vertex Digital Entertainment Technologies Inc.<span>August 2023 – December 2023</span></li>
+<li><h3>Customer Service Representative</h3>77 Group Inc.<span>February 2023 – July 2023</span></li>
+<li><h3>SMS Promoter / Encoder</h3>77 Group Inc.<span>December 2022 – January 2023</span></li>
+</ul>
+<h3 style="margin-top:34px">Current training</h3>
+<p>General Virtual Assistant program at McCare Career Academy. Hands-on practice in data entry, lead research, email triage, task tracking, and documentation.</p>
+</div></section>
+
+<section id="tools"><div class="wrap">
+<h2>Tools I use</h2>
+<p class="lead">Foundational tools for communication, organization, research, and administrative support, practiced during my VA training.</p>
+<ul class="chips"><li>Canva</li><li>Asana</li><li>Google Docs</li><li>Google Drive</li><li>HubSpot</li><li>Gmail</li><li>Microsoft Excel</li><li>Microsoft Word</li></ul>
+</div></section>
+
+<section id="projects"><div class="wrap">
+<h2>Featured projects</h2>
+<p class="lead">Training exercises and personal work samples from McCare Career Academy. Tap any image to enlarge it.</p>
+<div class="proj">
+<article class="card"><div class="ph"><img data-g="a" src="images/img03.jpg" alt="Participant tracker spreadsheet" loading="lazy"></div><div class="t"><h3>Participant tracker</h3><p>A client task brief turned into a tracker with owners, due dates, and priorities.</p></div></article>
+<article class="card"><div class="ph"><img data-g="b" src="images/img04.jpg" alt="Food menu planning task board" loading="lazy"></div><div class="t"><h3>Food menu planning board</h3><p>Planning, monitoring, and quality-control tasks organized in a project board.</p></div></article>
+<article class="card"><div class="ph"><img data-g="c" src="images/img05.jpg" alt="Registration list spreadsheet" loading="lazy"></div><div class="t"><h3>Registration list cleanup</h3><p>Reviewed 20 records, removed duplicates, flagged missing contact details, and produced a QC summary and submission email.</p></div><div class="strip"><img data-g="c" src="images/img06.jpg" alt="Summary and quality-control check"><img data-g="c" src="images/img07.jpg" alt="Draft submission email"></div></article>
+<article class="card"><div class="ph"><img data-g="d" src="images/img08.jpg" alt="Sweet Crumbs Christmas cookie gift box poster" loading="lazy"></div><div class="t"><h3>Social media captions</h3><p>Five engagement-focused captions with hashtags for a bakery’s holiday gift box.</p></div><div class="strip"><img data-g="d" src="images/img09.jpg" alt="Caption copy"></div></article>
+<article class="card"><div class="ph"><img data-g="e" src="images/img10.jpg" alt="Rome travel itinerary cover" loading="lazy"></div><div class="t"><h3>Rome travel itinerary</h3><p>A three-day itinerary with daily schedules and travel reminders, designed in Canva.</p></div><div class="strip"><img data-g="e" src="images/img11.jpg" alt="Itinerary page"><img data-g="e" src="images/img12.jpg" alt="Itinerary page"><img data-g="e" src="images/img13.jpg" alt="Itinerary page"><img data-g="e" src="images/img14.jpg" alt="Itinerary page"><img data-g="e" src="images/img15.jpg" alt="Itinerary page"><img data-g="e" src="images/img16.jpg" alt="Itinerary page"><img data-g="e" src="images/img17.jpg" alt="Itinerary page"></div></article>
+</div>
+</div></section>
+
+<section id="process"><div class="wrap">
+<h2>How I work</h2>
+<p class="lead">I check the source information, organize the work, and review the result before I submit or share it.</p>
+<ol class="steps"><li>Understand the request</li><li>Gather and verify information</li><li>Organize records and priorities</li><li>Review accuracy and completeness</li><li>Communicate progress and next steps</li></ol>
+</div></section>
+
+<section id="awards"><div class="wrap">
+<h2>Achievements</h2>
+<p class="lead">Completed the three-week General Virtual Assistant training at McCare Career Academy on December 11, 2026, and received five recognitions.</p>
+<div class="awards">
+<figure><img data-g="f" src="images/img18.jpg" alt="Certificate of Completion" loading="lazy"><figcaption>Certificate of Completion</figcaption></figure>
+<figure><img data-g="f" src="images/img19.jpg" alt="Outstanding Virtual Assistant Award" loading="lazy"><figcaption>Outstanding Virtual Assistant</figcaption></figure>
+<figure><img data-g="f" src="images/img20.jpg" alt="Best in Global Client Communication and Management Award" loading="lazy"><figcaption>Best in Global Client Communication and Management</figcaption></figure>
+<figure><img data-g="f" src="images/img21.jpg" alt="Data Entry Extraordinaire Award" loading="lazy"><figcaption>Data Entry Extraordinaire</figcaption></figure>
+<figure><img data-g="f" src="images/img22.jpg" alt="Efficient Virtual Assistant Award" loading="lazy"><figcaption>Efficient Virtual Assistant</figcaption></figure>
+<figure><img data-g="f" src="images/img23.jpg" alt="Client Brief Task Master Award" loading="lazy"><figcaption>Client Brief Task Master</figcaption></figure>
+</div>
+<h3 style="margin-top:46px">Typing skills certificate</h3>
+<div class="nums"><div>68<small>words per minute</small></div><div>98%<small>accuracy</small></div><div>67<small>net words per minute</small></div></div>
+<p>Additional practice results range from 80 to 100 WPM at roughly 90 to 98% accuracy, depending on the testing platform.</p>
+<p><img data-g="g" src="images/img24.jpg" alt="Typing skills certificate" style="max-width:240px;border-radius:10px;cursor:zoom-in;margin-top:12px" loading="lazy"></p>
+</div></section>
+
+<section id="rates"><div class="wrap">
+<h2>Availability and rates</h2>
+<p class="lead">Committed to reliable, organized virtual assistance. Open to flexible arrangements and long-term partnerships.</p>
+<div class="av">
+<div><b>Working days</b><strong>Mon – Fri</strong><span>Monday to Friday</span></div>
+<div><b>Working hours</b><strong>6–8 hours</strong><span>Per day, maximum</span></div>
+<div><b>Availability</b><strong>8:00 PM</strong><span>Philippine Time (PHT) onwards</span></div>
+<div class="rate"><b>Hourly rate</b><strong>$3–$5 USD</strong><span>$3 starting rate, negotiable up to $5</span></div>
+</div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+<h2>Let’s work together</h2>
+<p>Thank you for taking the time to review my portfolio. I look forward to contributing organized, accurate, and dependable support.</p>
+<p style="margin-top:24px"><a class="btn" href="mailto:lumbojohnlouie@gmail.com">lumbojohnlouie@gmail.com</a> <a class="btn ghost" href="tel:+639158144365">0915 814 4365</a></p>
+</div></section>
+<footer><div class="wrap">John Louie T. Lumbo, General Virtual Assistant and Data Entry</div></footer>
+
+<div id="lb" role="dialog" aria-modal="true" aria-label="Image viewer"><button class="x" aria-label="Close">×</button><button class="p" aria-label="Previous">‹</button><img alt=""><button class="n" aria-label="Next">›</button></div>
+<script>
+(function(){
+var lb=document.getElementById('lb'),im=lb.querySelector('img'),list=[],i=0;
+function show(){var e=list[i];im.src=e.src;im.alt=e.alt;lb.querySelector('.p').style.display=lb.querySelector('.n').style.display=list.length>1?'':'none'}
+function close(){lb.classList.remove('on')}
+document.querySelectorAll('img[data-g]').forEach(function(el){el.addEventListener('click',function(){
+list=[].slice.call(document.querySelectorAll('img[data-g="'+el.dataset.g+'"]'));i=list.indexOf(el);show();lb.classList.add('on')})});
+lb.querySelector('.x').onclick=close;
+lb.querySelector('.p').onclick=function(){i=(i+list.length-1)%list.length;show()};
+lb.querySelector('.n').onclick=function(){i=(i+1)%list.length;show()};
+lb.addEventListener('click',function(e){if(e.target===lb)close()});
+document.addEventListener('keydown',function(e){if(!lb.classList.contains('on'))return;
+if(e.key==='Escape')close();if(e.key==='ArrowLeft')lb.querySelector('.p').click();if(e.key==='ArrowRight')lb.querySelector('.n').click()});
+})();
+</script>
+</body>
+</html>
